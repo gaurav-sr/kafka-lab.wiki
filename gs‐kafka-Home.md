@@ -2,6 +2,11 @@ welcome to gs-kafka lab.
 
 # Overview
 
+# Starting the server
+1. KAFKA_CLUSTER_ID="$(bin/kafka-storage.sh random-uuid)"
+2. bin/kafka-storage.sh format -t $KAFKA_CLUSTER_ID -c config/kraft/server.properties
+3. bin/kafka-server-start.sh config/kraft/server.properties
+
 # Writing messages to Kafka
 
 Kafka provides producer objects to write messages to topic
