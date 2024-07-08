@@ -13,6 +13,8 @@ To design a consumer, few design points need to be considered
 * Is duplicate message allowed ?
 * What are the latency and throughput requirements ?
 
+The above requirements depend on use cases. For example, in credit card transaction, loss of message cannot be allowed. The transaction should have low latency but latency upto 600ms can be allowed. 
+
 # Common Kafka Commands
 
 
